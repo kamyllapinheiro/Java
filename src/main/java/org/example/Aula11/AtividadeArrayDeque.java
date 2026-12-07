@@ -1,5 +1,5 @@
 
-package org.example.Aula11.ListaDeRevisao;
+package org.example.Aula11;
 
 import java.util.ArrayDeque;
 import java.util.Deque;
